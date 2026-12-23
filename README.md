@@ -1,9 +1,23 @@
-# Benchpost
-
-> **Campus life, together.**  
-> *A Role-Based University Student Community & Collaboration Platform*
-
-Benchpost is a full-stack university community platform designed to replace scattered messaging groups, emails, and physical notice boards with one centralized, role-based digital workspace for students, faculty members, and campus administrators.
+<div align="center">
+  <h1>BenchPost</h1>
+  <p><strong>Campus life, together.</strong></p>
+  <p>
+    Full-stack, role-based university community and collaboration platform for discussions,
+    events, official announcements, polls, and moderated spaces built with React 19, TypeScript, and FastAPI.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+    <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/FastAPI-Python-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Auth-JWT_%2B_RBAC-4F46E5?style=flat-square" alt="JWT + RBAC" />
+  </p>
+  <p>
+    <a href="#key-capabilities-modules-aj">Capabilities</a> ·
+    <a href="#tech-stack">Tech Stack</a> ·
+    <a href="#architecture-overview">Architecture</a> ·
+    <a href="#repository-structure">Structure</a>
+  </p>
+</div>
 
 ---
 
@@ -70,7 +84,7 @@ SQLite (campusloop.db) / PostgreSQL (14 normalized tables)
 ## Repository Structure
 
 ```text
-Campus Loop/
+BenchPost/
 ├── backend/
 │   ├── app/
 │   │   ├── api/
